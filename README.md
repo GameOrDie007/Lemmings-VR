@@ -23,10 +23,7 @@ Lemmings 1994.
 
 ## Install on a PC
 
-**The easy way:** download **[Lemmings VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/Lemmings.VR.Installer.exe)**,
-double-click it and press **INSTALL**.
-
-Or by hand: download `Lemmings-VR-1.0-PCVR.zip`, unzip it, and double-click `Setup.bat`. Setup installs the game for you
+Download `Lemmings-VR-1.0-PCVR.zip`, unzip it, and double-click `Setup.bat`. Setup installs the game for you
 (no administrator) and looks for your games in the usual places: your Desktop, Documents and Downloads (OneDrive too),
 LaunchBox, eXoDOS, RetroBat, and the Games and DOS folders on each drive. If it does not find them, drag a game's folder,
 a zip or the CD's .cue onto the window. It makes a desktop shortcut and, if you want, a Steam library entry.
@@ -57,9 +54,12 @@ your settings and saves on the PC every time it runs.
   him, then set him down.
 - The stones in front of the level pause, set how fast lemmings come out, change the speed, rewind, and blow them all up.
 - One grip moves the level. Both grips pulled apart make it bigger, pushed together smaller.
+- Hold both hands together, palms up, and the Game Tome opens: the Lemmings manual as a book in your hand, with a controls
+  page and pages for your own notes. The game waits while you read.
 - Y or the Menu button opens the options. On the Steam Frame, D-pad down is X and the other three directions are Y.
 
-On the monitor: mouse and keyboard as in the DOS games, or a gamepad. Tab opens the options.
+On the monitor: mouse and keyboard as in the DOS games, or a gamepad. Tab opens the options, and the Game Tome is
+there too.
 
 Played on a Quest 3, both from a PC through Virtual Desktop and on the headset itself, and on a Steam Frame by itself.
 Other PC VR headsets should work too. We have not tried them.
