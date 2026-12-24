@@ -1,16 +1,16 @@
 Lemmings VR, a Game Or Die port
 Copyright (c) 2026 Game Or Die. All rights reserved.
 
-This download is free to install and play on your own computer.
+This download is free to install and play on your own computer or headset.
 Nothing else is licensed. No part of it may be copied, shared from anywhere
 but Game Or Die's own release page, modified, decompiled, disassembled,
 reverse engineered, sold, re-uploaded or used in another project, in whole
 or in part, without Game Or Die's written permission.
 
-What this covers: Game Or Die's own work in this download: the PC program,
-the PC it runs on, the VR mod, the world around the level, Game Or Die
-Hands, Game Or Die Options, the VR Options, the level editor, the installer
-and scripts, the models and the art.
+What this covers: Game Or Die's own work in this download: the PC program
+and the Quest 3 / Steam Frame app, the VR mod, the world around the level,
+Game Or Die Hands, Game Or Die Options, the VR Options, the level editor,
+the installers and scripts, the models and the art.
 
 What it does not cover, and grants no rights to: the Lemmings games
 themselves, their code (as released, and as decompiled and rebuilt here),
@@ -18,8 +18,9 @@ their data, their manuals, and their names and trademarks (they belong to
 their owners). None of the games' files are in this download: you need your
 own copies of the DOS games.
 
-Other people's parts keep their own licenses: the OpenXR loader and the
-Chakra Petch and Press Start 2P fonts. They are listed in
+Other people's parts keep their own licenses: the OpenXR loader, the Chakra
+Petch and Press Start 2P fonts, and in the Quest 3 / Steam Frame app the
+stb libraries and Android's native_app_glue. They are listed in
 licenses\README.txt and their texts are in the licenses folder. Those
 licenses cover only those parts.
 
