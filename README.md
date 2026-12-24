@@ -23,7 +23,10 @@ Lemmings 1994.
 
 ## Install on a PC
 
-Download `Lemmings-VR-1.0-PCVR.zip`, unzip it, and double-click `Setup.bat`. Setup installs the game for you
+**The easy way:** download **[Lemmings VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/Lemmings.VR.Installer.exe)**,
+double-click it and press **INSTALL**.
+
+Or by hand: download `Lemmings-VR-1.0-PCVR.zip`, unzip it, and double-click `Setup.bat`. Setup installs the game for you
 (no administrator) and looks for your games in the usual places: your Desktop, Documents and Downloads (OneDrive too),
 LaunchBox, eXoDOS, RetroBat, and the Games and DOS folders on each drive. If it does not find them, drag a game's folder,
 a zip or the CD's .cue onto the window. It makes a desktop shortcut and, if you want, a Steam library entry.
