@@ -26,7 +26,7 @@ Lemmings 1994.
 **The easy way:** download **[Lemmings VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/Lemmings.VR.Installer.exe)**,
 double-click it and press **INSTALL**.
 
-Or by hand: download `Lemmings-VR-1.0-PCVR.zip`, unzip it, and double-click `Setup.bat`. Setup installs the game for you
+Or by hand: download `Lemmings-VR-1.1-PCVR.zip`, unzip it, and double-click `Setup.bat`. Setup installs the game for you
 (no administrator) and looks for your games in the usual places: your Desktop, Documents and Downloads (OneDrive too),
 LaunchBox, eXoDOS, RetroBat, and the Games and DOS folders on each drive. If it does not find them, drag a game's folder,
 a zip or the CD's .cue onto the window. It makes a desktop shortcut and, if you want, a Steam library entry.
@@ -40,7 +40,7 @@ PC. Updating keeps your saves and settings. To remove the game, run `Uninstall.b
 
 ## Install on Quest 3 or Steam Frame
 
-Download `Lemmings-VR-1.0-Quest-and-Steam-Frame.zip` and unzip it on your PC.
+Download `Lemmings-VR-1.1-Quest-and-Steam-Frame.zip` and unzip it on your PC.
 
 - Quest 3: turn on Developer mode, plug the headset into the PC, and double-click `Setup.bat`. The game is then in the
   headset's Library, under Unknown Sources.
@@ -52,7 +52,9 @@ your settings and saves on the PC every time it runs.
 
 ## Playing in VR
 
-- Point at a lemming and pull the trigger, then at a job: he gets it. Or the job first, then the lemming.
+- Point at a lemming and pull the trigger, then at a job: he gets it. Or pick the job first: it stays on for every
+  lemming you press, until you pick another, run out of it, or press away from them.
+- PLAY starts the furthest level you have reached in that game. New Level lets you pick an earlier one.
 - Or lift him: your hand or the laser on him, then the grip. Take a job from its stone with the other hand and drop it on
   him, then set him down.
 - The stones in front of the level pause, set how fast lemmings come out, change the speed, rewind, and blow them all up.
